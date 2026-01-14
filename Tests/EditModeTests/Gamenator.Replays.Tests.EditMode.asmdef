@@ -1,0 +1,20 @@
+{
+    "name": "Gamenator.Core.ReplaysTests",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:5368b54765987408e92917f4242ccda5",
+        "GUID:ea43dd72c7f954d10b66c7681cc62a1c"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

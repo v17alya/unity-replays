@@ -1,0 +1,25 @@
+{
+    "name": "Gamenator.Replays",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:84651a3751eca9349aac36a66bba901b",
+        "GUID:1e91acd19c44984469f14e911e76366a",
+        "GUID:601b545008bf148d8a68e19aea364c62",
+        "GUID:dd36fa040d62e4d88b1be3dc1287fc56",
+        "GUID:90404630ab60f4f46a9bb205cd765c70",
+        "GUID:16d41718419894ea1bc1fe4c88117a68",
+        "GUID:5b3c5c5b3ee0c43f9a1c75f91992825a",
+        "GUID:20cc6b3803a2c0744a0943fa3fffa934"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

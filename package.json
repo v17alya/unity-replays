@@ -1,0 +1,24 @@
+{
+  "name": "com.gamenator.replays",
+  "displayName": "Replay System",
+  "version": "1.0.0",
+  "unity": "2021.3",
+  "description": "Replay recording and playback system for Unity with chunked ZIP storage, event capture, and local or HTTP streaming.",
+  "author": {
+    "name": "Vitalii Novosad",
+    "url": "https://github.com/v17alya"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "com.cysharp.unitask": "2.5.10"
+  },
+  "keywords": [
+    "replays",
+    "recording",
+    "playback",
+    "ghost",
+    "streaming",
+    "zip",
+    "unitask"
+  ]
+}
